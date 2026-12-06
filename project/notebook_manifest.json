@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "purpose": "Verify original holdout prediction replay; raw arrays remain local, fresh runs recompute them.",
+  "holdout_predictions": {
+    "path": "reports/official/final-holdout-predictions.npz",
+    "sha256": "1527ff92af410f97352b6013a3ba62210060a4a8a56c0edac1215f06ed8de320"
+  },
+  "holdout_report": {
+    "path": "reports/official/final-holdout.json",
+    "sha256": "592f9c54020d430a4f44a3936fd501af6784f3c256f8d8d6832d9142a416c4e5"
+  }
+}

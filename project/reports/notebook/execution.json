@@ -1,0 +1,20 @@
+{
+  "notebook": "project/defense.ipynb",
+  "executed_code_cells": 16,
+  "all_cells_completed_without_error": true,
+  "kernel": "ir-ranking-project",
+  "mode": "existing validated feature/model/neural caches; verified frozen holdout predictions",
+  "submission_rows": 63546,
+  "submission_sha256": "bee099f6d3d48d0554bedb03bd3c8041191fc31072ab11c1263641f5aa2fdb5f",
+  "matches_uploaded_submission": true,
+  "holdout_ndcg10": {
+    "bm25f": 0.5955790191027115,
+    "ltr": 0.6105914437878858,
+    "final": 0.641918783137166
+  },
+  "metric_source": "computed from labels and per-document predictions in notebook, not from stored scalar metric",
+  "public_kaggle_score": 0.64204,
+  "public_score_source": "previous user screenshot; hidden test labels unavailable locally",
+  "tests_passed": 46,
+  "base_dependency_pins_unchanged": true
+}

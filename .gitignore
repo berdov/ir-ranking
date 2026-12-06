@@ -42,3 +42,4 @@ project/reports/**/tuning-models/
 project/reports/**/audit-models/
 project/reports/**/final-models/
 project/.chart-data-*/
+.ipynb_checkpoints/
