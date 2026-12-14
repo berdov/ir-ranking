@@ -7,7 +7,8 @@
 - [ДЗ 3 — обучение ранжированию](hw3/README.md): ансамбль CatBoost; Kaggle nDCG@10 = 0.62630, бейзлайн 0.61621 побит.
 - [Итоговый проект — ранжирование VK MARCO](project/README.md): CatBoost и cross-encoder; Kaggle nDCG@10 = 0.64204, бейзлайн 0.59200 побит.
 
-Защита проекта: [ноутбук с расчётами](project/defense.ipynb),
+Материалы защиты проекта включают [презентацию](project/slides/defense.pptx),
+[PDF](project/slides/defense.pdf), [ноутбук с расчётами](project/defense.ipynb),
 [рассказ примерно на 6 минут](project/DEFENSE_TALK.md),
 [ответы на вопросы](project/DEFENSE.md).
 
